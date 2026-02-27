@@ -1,0 +1,19 @@
+[package]
+name = "traffic-controller"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+traffic-utils = { path = "../traffic-utils" }
+nom = { workspace = true }
+thiserror = { workspace = true } 
+
+[[example]]
+name = "gen_scn"
+path = "examples/gen_scn_interactive.rs"
+
+[[example]]
+name = "gen_potok_condition"
+path = "examples/gen_potok_condition_string_interactive.rs"

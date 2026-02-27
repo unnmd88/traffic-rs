@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "traffic-types",
+    "traffic-utils",
+    "traffic-controller",
+    # "traffic-snmp",
+    # "traffic-protocol-stcip",
+    # "traffic-protocol-ug405",
+    # "traffic-protocol-utmc",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Shilov Yury <unnmd88@gmail.com>"]
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+thiserror = "2.0.18"
+nom = { version = "8.0.0", features = ["std"] }
+nom-language = "0.1.0"
